@@ -1,0 +1,226 @@
+<!-- Live Server -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando DOM</title>
+
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <h1 id="titulo">Aprendendo DOM</h1>
+
+    <p id="texto">
+       O **DOM (Document Object Model)** é uma representação da estrutura de uma página HTML em forma de objetos.
+        No JavaScript, ele permite acessar, modificar, adicionar ou remover elementos da página, como textos, imagens, botões e estilos.
+         Com o DOM, é possível criar páginas interativas, respondendo às ações do usuário, como cliques, digitação e movimentos do mouse, sem precisar recarregar a página.
+
+    </p>
+
+    <button id="btnTexto">
+        Aprendendo DOM
+    </button>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo JSON</title>
+</head>
+<body>
+
+    <h2>Exemplo de JSON</h2>
+
+    <pre id="jsonExemplo"></pre>
+
+    <script>
+        // 1. Criando um objeto JavaScript
+        let usuario = {
+            id: 1,
+            nome: "Daniela",
+            email: "daniela@email.com"
+        };
+
+        // 2. Convertendo o objeto para JSON
+        let json = JSON.stringify(usuario);
+
+        // 3. Exibindo o JSON na página
+        document.getElementById("jsonExemplo").textContent = json;
+
+        // 4. Convertendo o JSON novamente para objeto
+        let objetoNovamente = JSON.parse(json);
+
+        // 5. Mostrando o objeto no console
+        console.log(objetoNovamente);
+    </script>
+
+</body>
+</html>
+    <hr>
+
+    <img
+        id="imagem"
+        src="https://via.placeholder.com/200"
+        alt="Imagem">
+
+    <br><br>
+
+    <button id="btnImagem">
+        Trocar Imagem
+    </button>
+
+    <hr>
+
+    <a
+        id="link"
+        href="https://google.com"
+        target="_blank">
+        Google
+    </a>
+
+    <br><br>
+
+    <button id="btnLink">
+        Alterar Link
+    </button>
+
+    <hr>
+
+    <input
+        type="text"
+        id="nome"
+        placeholder="Digite seu nome">
+
+    <button id="btnNome">
+        Mostrar Nome
+    </button>
+
+    <p id="resultado"></p>
+
+    <hr>
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Digite seu e-mail">
+
+    <p id="mensagemEmail"></p>
+
+    <hr>
+
+    <button id="btnClasse">
+        Mostrar/Ocultar Mensagem
+    </button>
+
+    <p id="mensagem" class="escondido">
+        Esta mensagem aparece e desaparece.
+    </p>
+
+    <hr>
+
+    <button id="btnCriar">
+        Criar Parágrafo
+    </button>
+
+    <button id="btnRemover">
+        Remover Último Parágrafo
+    </button>
+
+    <div id="container"></div>
+
+    <hr>
+
+    <form id="formulario">
+
+        <input
+            type="text"
+            placeholder="Digite alguma coisa">
+
+        <button>
+            Enviar
+        </button>
+
+    </form>
+
+    <hr>
+
+    <input
+        id="teclado"
+        placeholder="Pressione uma tecla">
+
+
+
+        <hr>
+
+    <h2>Consumindo APIs com JavaScript</h2>
+
+    <hr>
+
+    <h3>Exemplo de JSON</h3>
+
+    <button id="btnJson">
+        Mostrar Exemplo de JSON
+    </button>
+
+    <pre id="jsonExemplo"></pre>
+
+    <hr>
+
+    <h3>Consumindo uma API com Fetch</h3>
+
+    <button id="btnFetch">
+        Buscar Usuários (Fetch)
+    </button>
+
+    <hr>
+
+    <h3>Consumindo uma API com Async/Await</h3>
+
+    <button id="btnAsync">
+        Buscar Usuários (Async/Await)
+    </button>
+
+    <hr>
+
+    <h3>Tratamento de Erros</h3>
+
+    <button id="btnErro">
+        Simular Erro
+    </button>
+
+    <p id="mensagemErro"></p>
+
+    <hr>
+
+    <h3>Resultado</h3>
+
+    <table border="1" cellpadding="8">
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Cidade</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="listaUsuarios">
+
+        </tbody>
+
+    </table>
+
+    <hr>
+
+    <script type="module" src="static/js/main.js"></script>
+
+</body>
+</html>
